@@ -1,0 +1,6 @@
+{
+  "name": "Captura Estudio",
+  "description": "Estudio web para grabar pantalla, cámara con máscaras personalizadas, audio del sistema y micrófono en tiempo real.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
